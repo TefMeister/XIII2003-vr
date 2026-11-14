@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty. The first XIII VR mod found is for the 2020 remake (CastleTroy28's XIII-VR, Unity/BepInEx), not our 2003 game, so no pause; one topic, pointer sent to the dossier inbox.
+**Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; one search found no VR mod for the 2003 PC game. Nothing new.
+
+_Previous: **Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty. The first XIII VR mod found is for the 2020 remake (CastleTroy28's XIII-VR, Unity/BepInEx), not our 2003 game, so no pause; one topic, pointer sent to the dossier inbox._
 
 _Previous: **Last `/gr` pass: 2026-10-26 (estate sweep) — CHECK-IN.** Inbox empty; board rows are headset tests and our own release-notes upkeep. One search for another VR mod: none found (only the old widescreen and unofficial patches). Nothing new._
 
