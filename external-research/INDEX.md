@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: Still no public VR mod for the 2003 game; pointer in engine-research/inbox/.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty. Still no public VR mod for the 2003 game. The one for the 2020 remake (CastleTroy28) reached 0.1.258 (2026-12-16). Pointer left.
+
+_Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: Still no public VR mod for the 2003 game; pointer in engine-research/inbox/._
 
 _Previous: **Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; one search found no VR mod for the 2003 PC game. Nothing new._
 
