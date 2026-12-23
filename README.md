@@ -1,5 +1,11 @@
 # XIII2003-vr
 
+> ### ⏸️ Paused (2026-11-25)
+>
+> **CastleTroy28 has made [XIII-VR](https://github.com/CastleTroy28/XIII-VR)**, for the 2020 remake. Our own early build for the 2003 original stays on the [Releases page](https://github.com/TefMeister/XIII2003-vr/releases).
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **XIII (2003)** — a flat-to-VR modding project.
 
 Consolidated on 2026-08-30: each folder below used to be one of this project's
