@@ -1,5 +1,11 @@
 # XIII (2003) VR — Alpha 0.2.0
 
+> ### ⏸️ Paused (2026-11-25)
+>
+> **CastleTroy28 has made [XIII-VR](https://github.com/CastleTroy28/XIII-VR)**, for the 2020 remake. Our own early build for the 2003 original stays on the [Releases page](https://github.com/TefMeister/XIII2003-vr/releases).
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **First headset build (experimental).** This is a VR mod of *XIII - Classic*
 (the 2003 Unreal Engine 2 game). 0.2.0 adds the first attempt at putting the
 game into a VR headset — a flat "framebuffer in VR" view with live head-look —
